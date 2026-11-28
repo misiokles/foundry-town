@@ -54,8 +54,9 @@
 				"val" : 20
 			},
 			"fearless" : {
-				"type" : "FEARLESS"
-			}
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0}
 		}
 	}
 }
